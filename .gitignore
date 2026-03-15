@@ -1,0 +1,23 @@
+# Spring Boot
+target/
+*.log
+*.class
+*.jar
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/timing.properties
